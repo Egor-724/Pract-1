@@ -53,7 +53,7 @@
                     <Label Content="- Диапозон" Grid.Column="1" Grid.Row="1" HorizontalContentAlignment="Stretch"/>
                 </Grid>
             </GroupBox>
-            <Button x:Name="btnFull"  Content="Заполнить" Margin="0,10,0,5" Width="100" Click="btnFull_Click" />
+            <Button Background="Bisque" x:Name="btnFull"  Content="Заполнить" Margin="0,10,0,5" Width="100" Click="btnFull_Click" />
             <Button x:Name="btnCreate"  Content="Создать" Margin="0,5,0,10" Width="100" Click="btnCreate_Click"/>
         </StackPanel>
         <StackPanel Grid.Column="1" Grid.Row="1">
