@@ -1,0 +1,22 @@
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.deps.json
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.pdb
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.AssemblyInfoInputs.cache
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.AssemblyInfo.cs
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.csproj.CoreCompileInputs.cache
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\refint\Lib_7.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.pdb
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\ref\Lib_7.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.deps.json
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\bin\Debug\net8.0\Lib_7.pdb
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.AssemblyInfoInputs.cache
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.AssemblyInfo.cs
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.csproj.CoreCompileInputs.cache
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\refint\Lib_7.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\Lib_7.pdb
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Lib_7\obj\Debug\net8.0\ref\Lib_7.dll

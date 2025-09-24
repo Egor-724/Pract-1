@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB576FD-5F0D-4995-870B-1A9869EA69A0}|\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1.csproj|c:\\users\\\u0438\u0441\u043F-31\\desktop\\\u0430\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0435\u0433\u043E\u0440 \u0440\u043F\u043C\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6AB576FD-5F0D-4995-870B-1A9869EA69A0}|\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1.csproj|solutionrelative:\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22903AE1-6D0A-4DC0-AB92-346CD0262BF1}|\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1.csproj|c:\\users\\\u0438\u0441\u043F-31\\desktop\\\u0430\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0435\u0433\u043E\u0440 \u0440\u043F\u043C\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\arraymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22903AE1-6D0A-4DC0-AB92-346CD0262BF1}|\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1.csproj|solutionrelative:\u0431\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\arraymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5BBBF20-449A-4AA3-8BE6-CAB410B8B335}|Lib_7\\Lib_7.csproj|c:\\users\\\u0438\u0441\u043F-31\\desktop\\\u0430\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0435\u0433\u043E\u0440 \u0440\u043F\u043C\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\lib_7\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5BBBF20-449A-4AA3-8BE6-CAB410B8B335}|Lib_7\\Lib_7.csproj|solutionrelative:lib_7\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AB576FD-5F0D-4995-870B-1A9869EA69A0}|\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1.csproj|c:\\users\\\u0438\u0441\u043F-31\\desktop\\\u0430\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0435\u0433\u043E\u0440 \u0440\u043F\u043C\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AB576FD-5F0D-4995-870B-1A9869EA69A0}|\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1.csproj|solutionrelative:\u043F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\Lib_7\\Calculator.cs",
+              "RelativeDocumentMoniker": "Lib_7\\Calculator.cs",
+              "ToolTip": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\Lib_7\\Calculator.cs",
+              "RelativeToolTip": "Lib_7\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T14:15:09.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ArrayManager.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\ArrayManager.cs",
+              "RelativeDocumentMoniker": "\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\ArrayManager.cs",
+              "ToolTip": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\ArrayManager.cs",
+              "RelativeToolTip": "\u0411\u0438\u0431\u043B\u0438\u043E\u0442\u0435\u043A\u0430 1\\ArrayManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:43:03.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml",
+              "RelativeToolTip": "\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-11T08:31:22.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\\u0438\u0441\u043F-31\\Desktop\\\u0410\u043D\u0438\u0441\u0438\u043C\u043E\u0432 \u0415\u0433\u043E\u0440 \u0420\u041F\u041C\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1 \u2014 \u043A\u043E\u043F\u0438\u044F\\\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml.cs",
+              "RelativeToolTip": "\u041F\u0440\u0430\u043A\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F 1\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA9wGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:31:20.473Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

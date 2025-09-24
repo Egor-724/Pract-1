@@ -1,0 +1,22 @@
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.deps.json
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.pdb
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.AssemblyInfoInputs.cache
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.AssemblyInfo.cs
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.csproj.CoreCompileInputs.cache
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\refint\Библиотека 1.dll
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.pdb
+C:\Users\исп-31\Desktop\Анисимов Егор РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\ref\Библиотека 1.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.deps.json
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\bin\Debug\net8.0-windows\Библиотека 1.pdb
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.AssemblyInfoInputs.cache
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.AssemblyInfo.cs
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.csproj.CoreCompileInputs.cache
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\refint\Библиотека 1.dll
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\Библиотека 1.pdb
+C:\Users\anisi\Desktop\ШАРАГА\Практические РПМ\Практическая 1\Библиотека 1\obj\Debug\net8.0-windows\ref\Библиотека 1.dll
